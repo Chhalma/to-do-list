@@ -1,11 +1,12 @@
 # To-Do List App
 
-A simple and responsive To-Do List application built with **React**. Users can add, edit, delete. This project demonstrates practical React skills and front-end development.
+A simple and responsive To-Do List application built with **React**. Users can add, edit, delete and make as Complete. This project demonstrates practical React skills and front-end development.
 
 ## Features
 - Add new tasks
 - Edit existing tasks
 - Delete tasks
+- Mark as Complete
 - Responsive UI using React (React-Bootstrap)
 
 ## Tech Stack
